@@ -1,0 +1,6 @@
+{
+  "name": "Veera English Learning App",
+  "description": "An interactive language learning platform featuring personalized onboarding, lesson path progression, gamified exercises, dynamic Gemini-powered explanations, conversation practice, and offline materials.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
